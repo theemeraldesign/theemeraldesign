@@ -16,7 +16,7 @@ I design and build practical digital products, from polished user interfaces to 
 
 ## About
 
-I'm Adebisi Israel, known online as Emerald. I'm an Industrial Mathematics student at the Federal University of Technology, Akure (FUTA), with a strong interest in computer science, software engineering, product design and technology.
+I'm Adebisi Israel, known online as Emerald. I'm a technology enthusiast, software developer and digital designer focused on building useful products and improving how people interact with technology.
 
 My work combines software development and visual design. I enjoy turning ideas into usable products, improving existing applications, and learning by building.
 
